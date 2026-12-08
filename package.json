@@ -1,0 +1,29 @@
+{
+  "name": "cipres-stock",
+  "version": "1.4.4",
+  "description": "A full-stack desktop and web application designed for bakeries (Ciprés Stock) to manage their inventory, clients, sales tickets, and administrative access.",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run start-frontend\" \"npm run start-backend\"",
+    "start-frontend": "cd frontend && npm run dev",
+    "start-backend": "cd backend && mvnw.cmd spring-boot:run",
+    "app": "cd frontend && npm run electron:dev",
+    "build-installer": "cd frontend && npm run electron:build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Scar1934/PIA-Equipo-4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Scar1934/PIA-Equipo-4/issues"
+  },
+  "homepage": "https://github.com/Scar1934/PIA-Equipo-4#readme",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "mysql2": "^3.22.2"
+  }
+}

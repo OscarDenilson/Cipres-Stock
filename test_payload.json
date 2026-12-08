@@ -1,0 +1,11 @@
+{
+  "totalAmount": 10,
+  "items": [
+    {
+      "product": { "id": 1 },
+      "quantity": 1,
+      "unitPrice": 10,
+      "subTotal": 10
+    }
+  ]
+}
